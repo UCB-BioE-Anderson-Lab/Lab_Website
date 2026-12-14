@@ -2,7 +2,7 @@
 
 This repository contains the MkDocs-based source for the Anderson Lab website at UC Berkeley.
 
-🌐 Live site: [https://ucb-bioe-anderson-lab.github.io/](https://ucb-bioe-anderson-lab.github.io/)
+🌐 Live site: [https://andersonlab.qb3.berkeley.edu/](https://andersonlab.qb3.berkeley.edu/) (until campus DNS points there: [https://ucb-bioe-anderson-lab.github.io/Lab_Website/](https://ucb-bioe-anderson-lab.github.io/Lab_Website/))
 
 ---
 
@@ -11,8 +11,8 @@ This repository contains the MkDocs-based source for the Anderson Lab website at
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/UCB-BioE-Anderson-Lab/UCB-BioE-Anderson-Lab.github.io.git
-cd UCB-BioE-Anderson-Lab.github.io
+git clone https://github.com/UCB-BioE-Anderson-Lab/Lab_Website.git
+cd Lab_Website
 ```
 
 ### 2. Set Up the Environment
