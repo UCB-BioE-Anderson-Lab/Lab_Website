@@ -1,0 +1,6 @@
+# Content worlds this installation mounts. One path per line.
+#
+# THIS FILE IS ALSO WHAT MAKES THIS DIRECTORY AN INSTALLATION: the C11 toolkit finds its
+# home by walking up from the working directory looking for exactly this path. Mounts are
+# NOT transitive: name every world this project needs directly.
+~/.cortex/chats/0e13e880-8e9

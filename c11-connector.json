@@ -1,0 +1,6 @@
+{
+  "name": "Lab_Website",
+  "what": "The Anderson Lab's public website at UC Berkeley: MkDocs Material source (home, research, publications, teaching, with publication and patent metadata in docs/data/) and the build and deploy script that publishes it to GitHub Pages from the gh-pages branch.",
+  "sharables": "sharables",
+  "docs": "INSTALLATION.md"
+}

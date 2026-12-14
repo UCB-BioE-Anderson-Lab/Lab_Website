@@ -45,3 +45,8 @@ Thumbs.db
 *.deploy/
 
 mkdocs-env/
+# A chat opened on this repository writes its own logs here; the scaffolding is tracked,
+# what a session generates is not.
+log/
+state/
+engine/state/
