@@ -43,7 +43,7 @@
       <h2>Opportunities</h2>
       <p>
         We welcome curious and motivated researchers at every level, including undergraduates, MEng students, PhD students, postdocs, and visiting scholars.
-        Learn more in our <a href="/teaching/">Teaching</a> and <a href="/publications/">Research</a> sections.
+        Learn more in our <a href="teaching/">Teaching</a> and <a href="publications/">Research</a> sections.
       </p>
     </div>
 
